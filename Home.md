@@ -1,6 +1,8 @@
 # ThirdPerson Action Platformer Template
 ### Unreal Engine 4.12+
 
+[Forum Post](https://forums.unrealengine.com/community/community-content-tools-and-tutorials/97643-free-thirdperson-action-platformer)
+
 ## Release 1.1
 
 [Latest Trailer](https://www.youtube.com/watch?v=6rWOd2f7eHs)
@@ -116,4 +118,4 @@ Timeline-based platforms
 -Level streaming example map
 
 
-**### IMPORTANT: The project does not include any of the custom animations as they were purchased separately and cannot be distributed .**
+### **IMPORTANT: The project does not include any of the custom animations as they were purchased separately and cannot be distributed .**
