@@ -1,16 +1,19 @@
 # ThirdPerson Action Platformer Template
+### Unreal Engine 4.12+
+
+## Release 1.1
 
 [Latest Trailer](https://www.youtube.com/watch?v=6rWOd2f7eHs)
 
-NEW FEATURES:
+**NEW FEATURES:**
 
-Air Jump and Dash - New abilities! You can now air jump (double jump / triple jump) with customizable number of times and impulse. You can also manually slide with customizable speed and duration!
+**Air Jump and Dash** - New abilities! You can now air jump (double jump / triple jump) with customizable number of times and impulse. You can also manually slide with customizable speed and duration!
 
-Grapple System - Shoot grapple and swing freely, or pull yourself to object (think Attack on Titan or Bionic Commando for those old timers like myself lol)
+**Grapple System** - Shoot grapple and swing freely, or pull yourself to object (think Attack on Titan or Bionic Commando for those old timers like myself lol)
 
-Power Ups - You can now easily add permanent or temporary abilities to your character. Includes UMG widgets for both cases.
+**Power Ups** - You can now easily add permanent or temporary abilities to your character. Includes UMG widgets for both cases.
 
-Dynamic Camera - Took some tips from a GDC presentation on the camera system in Journey. The camera now adjusts FOV and boom arm length based on pitch. Also there is an offset while the character is standing still (rule of thirds). While sprinting the camera pulls back (seen in many games).
+**Dynamic Camera** - Took some tips from a GDC presentation on the camera system in Journey. The camera now adjusts FOV and boom arm length based on pitch. Also there is an offset while the character is standing still (rule of thirds). While sprinting the camera pulls back (seen in many games).
 
 Multiple character Select - Added 3 characters (children of master character BP) to demonstrate how easy it is to change abilities. You can switch characters at any time with a key and each character has certain stats / abilities (one is strong but slow, another is weak but fast). I included a UMG widget with the character name and portrait. As well as an easy alert system. Due to the nature of the Character C++ class, I am restricting the switch only when the characters are idle.
 
@@ -38,6 +41,8 @@ R - Toggle between Aim Mode - allows you to shoot your grapple
 Left CTRL - Toggle walk mode
 1,2,3 Keys - Change between characters
 
+
+## Release 1.0
 
 [Initial Trailer](https://www.youtube.com/watch?v=KSRnJrdP_qc)
 
